@@ -1,0 +1,112 @@
+{
+  "engine": "pg-halfvec",
+  "params": {
+    "ef_search": "20"
+  },
+  "load": {
+    "n": 39980,
+    "qps": 1999.0,
+    "mean_ms": 8.0,
+    "p50_ms": 6.07,
+    "p95_ms": 17.5,
+    "p99_ms": 21.5,
+    "p99_ms_exact": 21.50151119,
+    "conc": 16,
+    "errors": 0,
+    "error_sample": [],
+    "littles_L": 15.99,
+    "server_cores": 1.97,
+    "throttled_pct": 0.0
+  },
+  "writes": {
+    "inserted": 754,
+    "customers_erased": 60,
+    "rows_erased": 213,
+    "target_inserts": 1000,
+    "target_erasures": 80,
+    "insert_lag": {
+      "p50_s": 4.772,
+      "p99_s": 9.693,
+      "max_s": 9.843,
+      "p99_s_exact": 9.692530825000002
+    },
+    "erasure_lag": {
+      "p50_s": 4.836,
+      "p99_s": 9.548,
+      "max_s": 9.695,
+      "p99_s_exact": 9.547966454
+    }
+  },
+  "ghost_hits": 0,
+  "recall_after_churn": 0.9042,
+  "recall_after_churn_exact": 0.9042,
+  "stats_before": {
+    "table_mb": 400.5,
+    "index_mb": 185.6,
+    "live_rows": 94270,
+    "dead_rows": 995,
+    "mem_mb": 984.3
+  },
+  "stats_after": {
+    "table_mb": 400.5,
+    "index_mb": 187.0,
+    "live_rows": 94811,
+    "dead_rows": 1208,
+    "mem_mb": 984.0
+  },
+  "timeline_p99": [
+    {
+      "t_s": 0.0,
+      "n": 11213,
+      "qps": 2242.6,
+      "mean_ms": 7.14,
+      "p50_ms": 5.81,
+      "p95_ms": 16.11,
+      "p99_ms": 19.91
+    },
+    {
+      "t_s": 5.0,
+      "n": 11342,
+      "qps": 2268.4,
+      "mean_ms": 7.05,
+      "p50_ms": 5.84,
+      "p95_ms": 15.85,
+      "p99_ms": 19.33
+    },
+    {
+      "t_s": 10.0,
+      "n": 10167,
+      "qps": 2033.4,
+      "mean_ms": 7.87,
+      "p50_ms": 6.32,
+      "p95_ms": 17.99,
+      "p99_ms": 21.79
+    },
+    {
+      "t_s": 15.0,
+      "n": 7258,
+      "qps": 1451.6,
+      "mean_ms": 11.03,
+      "p50_ms": 6.76,
+      "p95_ms": 19.86,
+      "p99_ms": 24.09
+    }
+  ],
+  "build": {},
+  "maintenance": {
+    "maintenance": "VACUUM",
+    "maintenance_s": 0.34
+  },
+  "stats_after_maintenance": {
+    "table_mb": 400.5,
+    "index_mb": 187.0,
+    "live_rows": 95541,
+    "dead_rows": 213,
+    "mem_mb": 981.6
+  },
+  "recall_after_maintenance": 0.9042,
+  "restore": {
+    "maintenance": "VACUUM",
+    "maintenance_s": 16.18
+  }
+}
